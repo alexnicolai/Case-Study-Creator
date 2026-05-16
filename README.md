@@ -1,5 +1,7 @@
 # Case Study Interviewer
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Falexnicolai%2FCase-Study-Creator)
+
 A web app that guides you through a structured interview about a real project,
 collects written answers and screenshots, and produces two portfolio-ready
 deliverables:
@@ -39,6 +41,17 @@ npm run dev      # http://localhost:3000
 npm run build    # production build
 npm run lint
 ```
+
+## Deploy
+
+The app is fully client-side — no server, database, or environment variables —
+so it deploys as a standard Next.js project.
+
+1. Click the **Deploy with Vercel** button above (or import the repo at
+   [vercel.com/new](https://vercel.com/new)).
+2. Vercel auto-detects Next.js; keep the default build settings.
+3. Deploy. Pushes to `main` redeploy automatically, and every pull request
+   gets its own preview URL.
 
 ## Project structure
 
